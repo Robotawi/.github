@@ -5,25 +5,24 @@ title: "[Spike]: "
 ---
 
 ## Related Links
-<!-- Links to related issues, chat threads, or other references. -->
+<!-- Links to related issues or other references. -->
 
-- 
+-
 
-## Description
-<!-- Write what the spike investigates and why. -->
+## Question
+<!-- The one question this spike must answer, and why it matters now. -->
 
-## Output
-<!-- Write the findings here and share them with the whole team or the product owner. -->
+## Time Box
+<!-- The maximum time to spend, for example 1 day. Stop when it runs out, even without a full answer. -->
 
-## Reporting
-### Cause
-<!-- Describe in detail what caused the bug. (5W1H or the 5 Whys can help.) -->
+## Approach
+<!-- What you will try, read or measure. -->
 
-### Solution
-<!-- Describe how it was solved. -->
+## Findings
+<!-- What you learned, with evidence such as numbers, links or screenshots. -->
 
-### Long-term solution
-<!-- Describe any long-term or permanent fix that is needed, for example an improvement to operations. -->
+## Decision and Next Steps
+<!-- The answer: go, no-go, or needs more work. Link any issues created from it. -->
 
 ## Notes
 <!-- Additional remarks. -->
