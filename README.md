@@ -1,7 +1,5 @@
 # .github
 
-Default issue templates for repositories owned by Robotawi.
-
 Any repository under this account that has no `.github/ISSUE_TEMPLATE` folder of its own uses the templates in this repository when a new issue is created.
 
 ## Templates
